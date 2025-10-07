@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C.mahir</title>
+</head>
+<body>
+ <!-- <script>
+// soal 1 :	Menentukan lama bekerja seseorang berdasarkan jam masuk dan jam keluar dengan asumsi jam hanya 1 sampai dengan 12 dan lama bekerja seorang pegawai kurang dari 12 jam. 
+function hitungLamaBekerja(jamMasuk, jamKeluar) {
+    let lamaKerja = jamKeluar - jamMasuk;
+    if (lamaKerja < 0) {
+        lamaKerja += 12;
+    }
+    alert(`Lama Bekerja ${lamaKerja} Jam`);
+}
+</script>
+
+<script>
+// soal 2 :	Menentukan biaya parkir berdasarkan lama parkir yang dihitung berdasarkan selisih jam masuk dan jam keluar (dengan ketentuan seperti soal no 1). Biaya parkir 2 jam pertama 1500 dan perjam berikutnya 1000.
+function hitungBiayaParkir(jamMasuk, jamKeluar) {
+    let lamaParkir = jamKeluar - jamMasuk;
+    if (lamaParkir < 0) {
+        lamaParkir += 12;
+    }
+
+    let tarif = 0;
+    
+    if (lamaParkir <= 2) {
+        tarif = 1500;
+    } else {
+        tarif = 1500;
+        let jamTambahan = lamaParkir - 2;
+        tarif += jamTambahan * 1000;
+    }
+    
+    alert(`Lama Parkir ${lamaParkir} Jam. Tarif Parkir Rp${tarif}`);
+}
+</script>
+
+<script>
+// soal 3 :	Menghitung lama dalam jam dan menit berdasarkan selisih waktu dalam menit berdasarkan jam mulai (jam,menit) dan jam selesai (jam menit) yang diinput.
+function hitungLamaWaktu(jm1, mnt1, jm2, mnt2) {
+    let totalMenitMulai = (jm1 % 12) * 60 + mnt1;
+    let totalMenitSelesai = (jm2 % 12) * 60 + mnt2;
+
+    if (totalMenitSelesai <= totalMenitMulai) {
+        totalMenitSelesai += 12 * 60;
+    }
+    
+    let selisihMenit = totalMenitSelesai - totalMenitMulai;
+
+    let jam = Math.floor(selisihMenit / 60);
+    let menit = selisihMenit % 60;
+    
+    alert(`${selisihMenit} menit, atau ${jam} jam ${menit} menit`);
+}
+</script>
+
+<script>
+// soal 4 : Menaikan jam sebesar 1 menit dari jam (Jam dan Menit) yang diinput.
+function naikkanSatuMenit(jam, menit) {
+    menit += 1;
+
+    if (menit >= 60) {
+        menit = 0;
+        jam += 1;
+        
+        if (jam >= 24) {
+            jam = 0; 
+        }
+    }
+    
+    let jamStr = String(jam).padStart(2, '0');
+    let menitStr = String(menit).padStart(2, '0');
+
+    if (jam === 0) { 
+         jamStr = '00'; 
+         if (String(jam).padStart(2, '0') === '00' && menitStr === '00') {
+             jamStr = '24';
+         }
+    }
+
+    alert(`Hasil Setelah dinaikkan 1 menit: ${jamStr} ${menitStr}`);
+}
+</script>
+
+<script>
+// soal 5 : Sebuah acara wisata akam menggunakan mobil berkapasitas 7 penumpang per mobil. Apabila terjadi kelebihan penumpang (meskipun hanya 1 orang), maka mobil yang digunakan ditambah 1. Buat program untuk menghitung jumlah mobil yang diperlukan berdasarkan jumlah peserta yang akan ikut.
+function hitungJumlahMobil(jumlahPeserta) {
+    const kapasitasMobil = 7;
+    let jumlahMobil = Math.ceil(jumlahPeserta / kapasitasMobil);
+    alert(`Jumlah Mobil Yang disediakan: ${jumlahMobil}`);
+}
+</script>
+
+<script>
+// soal 6 : Menentukan N hari yang akan datang dimana N diinput dengan asumsi sekarang hari senin. 
+function tentukanHari(N) {
+    const daftarHari = ["SENIN", "SELASA", "RABU", "KAMIS", "JUMAT", "SABTU", "MINGGU"];
+    const hariAwalIndex = 0; 
+    const sisaHari = N % 7; 
+    const hariAkhirIndex = (hariAwalIndex + sisaHari) % 7;
+    
+    alert(`Nama Hari: ${daftarHari[hariAkhirIndex]}`);
+}
+</script>
+
+<script>
+// soal 7 : Menentukan Kalimat dari bilangan 1-99 yang diinput 
+function konversiBilangan(bilangan) {
+    if (bilangan < 1 || bilangan > 99) {
+        alert("Bilangan di luar rentang 1-99");
+        return;
+    }
+
+    const satuan = [
+        "", "SATU", "DUA", "TIGA", "EMPAT", "LIMA", 
+        "ENAM", "TUJUH", "DELAPAN", "SEMBILAN"
+    ];
+
+    if (bilangan < 10) {
+        alert(`Kalimat: ${satuan[bilangan]}`);
+        return;
+    }
+    
+    if (bilangan >= 10 && bilangan <= 19) {
+        let kalimat;
+        switch (bilangan) {
+            case 10: kalimat = "SEPULUH"; break;
+            case 11: kalimat = "SEBELAS"; break;
+            default: kalimat = satuan[bilangan % 10] + " BELAS"; 
+        }
+        alert(`Kalimat: ${kalimat}`);
+        return;
+    }
+    
+    const puluhanStr = satuan[Math.floor(bilangan / 10)] + " PULUH";
+    const satuanStr = satuan[bilangan % 10];
+    
+    alert(`Kalimat: ${(puluhanStr + " " + satuanStr).trim()}`);
+}
+</script> -->
+</body>
+</html>
